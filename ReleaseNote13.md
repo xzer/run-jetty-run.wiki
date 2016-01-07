@@ -30,7 +30,7 @@ http://run-jetty-run.googlecode.com/svn/trunk/updatesite
       * [Issue 64](https://code.google.com/p/run-jetty-run/issues/detail?id=64) :shutdown issue
       * [Issue 62](https://code.google.com/p/run-jetty-run/issues/detail?id=62) :change default MexPermSize to 128m
     * Fixed bugs
-      * [Issue 75](https://code.google.com/p/run-jetty-run/issues/detail?id=75) [nightly](nightly.md)source scanner not working in Jetty7
+      * [Issue 75](https://code.google.com/p/run-jetty-run/issues/detail?id=75) [nightly](nightly)source scanner not working in Jetty7
       * [Issue 63](https://code.google.com/p/run-jetty-run/issues/detail?id=63) port detect not working when you launch multiple times very fast
       * [Issue 67](https://code.google.com/p/run-jetty-run/issues/detail?id=67) detect if webapp exist when launching
       * [Issue 70](https://code.google.com/p/run-jetty-run/issues/detail?id=70) Run jety run can't launch if project name   contains space

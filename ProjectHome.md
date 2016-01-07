@@ -11,7 +11,7 @@
   * http://run-jetty-run.googlecode.com/svn/trunk/updatesite
 
 ## News ##
-  * We have recently been working on jetty version update for Jetty7/Jetty8 and Jetty 9 support . For more details , please reference to our [[Nightly](Nightly.md)] page.
+  * We have recently been working on jetty version update for Jetty7/Jetty8 and Jetty 9 support . For more details , please reference to our [[Nightly](Nightly)] page.
 
   * 1.3.3 is released ,some minor bug fixing and move to latest jetty version!
 
@@ -27,10 +27,10 @@
   * Now Run Jetty Run is available on Marketplace!
     * http://marketplace.eclipse.org/content/run-jetty-run
 
-  * Please feel free to leave your comment to us here! [UsersFeelingAboutRJR](UsersFeelingAboutRJR.md)
+  * Please feel free to leave your comment to us here! [UsersFeelingAboutRJR](UsersFeelingAboutRJR)
 
   * Nightly Update Site http://run-jetty-run.googlecode.com/svn/trunk/updatesite-nightly
-    * For more details please reference to [Nightly feature and issues ](Nightly.md)
+    * For more details please reference to [Nightly feature and issues ](Nightly)
 
 
 ---
@@ -75,12 +75,12 @@ I(Tony) think there are some benefits to use Run-Jetty-Run instead of WTP:
 _Created by Tony Wang  2012/3/16_
 
 
-> [Run Jetty Run 1.3.3 release note](ReleaseNote133.md)
+> [Run Jetty Run 1.3.3 release note](ReleaseNote133)
 
 ### 1.3.2 ###
 _Created by Tony Wang  2012/1/6_
 
-> [Run Jetty Run 1.3.2 release note](ReleaseNote132.md)
+> [Run Jetty Run 1.3.2 release note](ReleaseNote132)
 
 ### 1.3.1 ###
 _Created by Tony Wang  2011/9/14_
@@ -90,7 +90,7 @@ _Created by Tony Wang  2011/9/14_
 ### 1.3.0 ###
 _Created by Tony Wang  2011/7/31_
 
-> [Run Jetty Run 1.3 release note](ReleaseNote13.md)
+> [Run Jetty Run 1.3 release note](ReleaseNote13)
 
 ### 1.2.2.1 ###
 _Created by Tony Wang  2011/5/19_
@@ -100,7 +100,7 @@ _Created by Tony Wang  2011/5/19_
 ### 1.2.2 ###
 _Created by Tony Wang  2011/5/19_
 
-> [Run Jetty Run 1.2.2 release note](ReleaseNote122.md)
+> [Run Jetty Run 1.2.2 release note](ReleaseNote122)
 
 > Simple introduce for current RunJettyRun and new feature in 1.2.2
 > <a href='http://www.youtube.com/watch?feature=player_embedded&v=fd8iHPEoNec' target='_blank'><img src='http://img.youtube.com/vi/fd8iHPEoNec/0.jpg' width='425' height=344 /></a>
@@ -115,14 +115,14 @@ _Created by Tony Wang  2011/3/24_
 ### 1.2.1 ###
 _Created by Tony Wang  2011/3/22_
 
-> [Run Jetty Run 1.2.1 release note](ReleaseNote121.md)
+> [Run Jetty Run 1.2.1 release note](ReleaseNote121)
 
 
 
 ### 1.2 ###
 _Created by Tony Wang  2011/3/11_
 
-> [Run Jetty Run 1.2 release note](ReleaseNote12.md)
+> [Run Jetty Run 1.2 release note](ReleaseNote12)
 
 ### 1.1.1 ###
 _Created by James Synge  2009/5/7_

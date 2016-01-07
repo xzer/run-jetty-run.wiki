@@ -38,10 +38,10 @@ If SSL is enabled, the options below are also required:
   * The keystore password (used to check the integrity of the keystore)
   * The key password (required to unlock the key)
 
-For all functionality, please reference to [RunJettyRun Configurations](RJRConfigurations.md) .
+For all functionality, please reference to [RunJettyRun Configurations](RJRConfigurations) .
 
 
-For the classpath tab , you could find more detail in [Classpath](Classpath.md).
+For the classpath tab , you could find more detail in [Classpath](Classpath).
 
 If you need more control than Run Jetty Run provides, you have choices:
   * Post a new issue directly to let us know.

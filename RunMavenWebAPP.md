@@ -13,7 +13,7 @@ Forgot those configuration in pom.xml or WTP and save your time,
 use RJR to run it today.
 
 
-For more details about how to run RJR, please referenced to [GettingStarted](GettingStarted.md) and [UserGuide](UserGuide.md)  .
+For more details about how to run RJR, please referenced to [GettingStarted](GettingStarted) and [UserGuide](UserGuide)  .
 
 
 Try it , you will love it. ;)

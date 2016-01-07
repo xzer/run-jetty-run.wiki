@@ -26,7 +26,7 @@ Please check the accpected feature list below:
 
 Enhancement
 
-  * [Issue #11](https://code.google.com/p/run-jetty-run/issues/detail?id=#11) [PATCH](PATCH.md) Support for Jetty-Plus
+  * [Issue #11](https://code.google.com/p/run-jetty-run/issues/detail?id=#11) [PATCH](PATCH) Support for Jetty-Plus
   * [Issue #57](https://code.google.com/p/run-jetty-run/issues/detail?id=#57) running the plugin directly from the run as debug as menu
   * [Issue #59](https://code.google.com/p/run-jetty-run/issues/detail?id=#59) Write enablement for Short cut
   * [Issue #60](https://code.google.com/p/run-jetty-run/issues/detail?id=#60) support eclipse linked resource in web app folder

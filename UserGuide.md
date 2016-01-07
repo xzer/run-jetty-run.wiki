@@ -8,7 +8,7 @@ Here we explain most the information Run-Jetty-Run user might need to know.
 
 # How to use it in easiest way #
 
-Right click your project in project explorer and select "run-as" => "Run Jetty" ,it's really easy to setup and run it , check [GettingStarted](GettingStarted.md) out!
+Right click your project in project explorer and select "run-as" => "Run Jetty" ,it's really easy to setup and run it , check [GettingStarted](GettingStarted) out!
 
 Note: the only requirement is that your project have to contain a "WEB-INF" folder.
 
@@ -84,7 +84,7 @@ You could change the port , context-path, web-app directory in the run configura
 
 They are not the same , in most case you will only access the webapp classpath , the Jetty classpath will only be changed when you want to extends Jetty or change jetty version.
 
-For more details , please reference to [Classpath](Classpath.md) .
+For more details , please reference to [Classpath](Classpath) .
 
 
 ---
@@ -92,7 +92,7 @@ For more details , please reference to [Classpath](Classpath.md) .
 
 # How to update web-app classpath to add/exclude jars #
 
-Please reference to [Classpath](Classpath.md) .
+Please reference to [Classpath](Classpath) .
 
 
 ---
@@ -106,7 +106,7 @@ Please reference to [Classpath](Classpath.md) .
 
   * Now default disable after 1.3.3 , you could enable it manually in the run configuration.
 
-For more details about full details of source monitor, please reference to [SourceMonitorFeature](SourceMonitorFeature.md) page.
+For more details about full details of source monitor, please reference to [SourceMonitorFeature](SourceMonitorFeature) page.
 
 
 
@@ -132,7 +132,7 @@ You could enable the "JNDI support" in "Advanced options" of Run Configuraiton.
 
 # How to enable SSL #
 
-Please reference to [SSLGuide](SSLGuide.md) page for more details.
+Please reference to [SSLGuide](SSLGuide) page for more details.
 
 
 ---
@@ -140,4 +140,4 @@ Please reference to [SSLGuide](SSLGuide.md) page for more details.
 
 # Other advanced usage or system properties we supprot #
 
-Please reference to [Advanced Usage](AdvancedUsage.md) to see more thing we could do.
+Please reference to [Advanced Usage](AdvancedUsage) to see more thing we could do.
