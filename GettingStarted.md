@@ -1,6 +1,6 @@
 # Installing #
 
-Well, that's easy. Simply use Eclipse's update manager (Help -> Updates -> Find and install... -> Search for new features to install) to add a remote site and point it to http://run-jetty-run.googlecode.com/svn/trunk/updatesite. Click finish, select the plugin  and finish again. Done.
+Well, that's easy. Simply use Eclipse's update manager (Help -> Updates -> Find and install... -> Search for new features to install) to add a remote site and point it to http://xzer.github.io/run-jetty-run-updatesite/nightly/. Click finish, select the plugin  and finish again. Done.(All the history version's update site address can be found at http://xzer.github.io/run-jetty-run/)
 
 Also you could use marketplace client to search RunJettyRun.
 
